@@ -33,7 +33,6 @@ The underlying client OS can be any mobile operating system (Android). android s
 
 Users will be able to access Link only online. Initially, this will be hosted as a standalone application but may later be integrated with other university systems. Clients/users are encouraged to use some of the latest versions of android to achieve full user experience.
 
-
 **2.3  Persistence**
 All the data will be saved in the remote server.
 
@@ -52,3 +51,6 @@ Programming: java android Framework.
 Database: lamp server.
 Diagrams: draw.io
 Schedule: taiga.io
+
+**Use_case **
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/userCases_.jpg!
