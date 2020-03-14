@@ -56,7 +56,7 @@ Schedule: taiga.io
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/userCases_.jpg!
 
 
-#Login Activity Diagram
+**Login Activity Diagram**
 
 The following activity diagram explains the relationships between the system, the interface and
 the database when a user of the system tries to login to the system.
