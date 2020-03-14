@@ -66,3 +66,16 @@ The the request handler class then processes the student number entered by the u
 check the existence of that user in the database. 
 
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/LoginActivityDiagram.jpg!
+
+**Sign Up Activity Diagram**
+
+The following activity diagram explains the relationship between the user, the internal system and
+the database.
+It depicts the process followed when a user requests to sign up on the system. The user and
+system are currently in an idle state. Upon request of the user, the system redirects the user to
+the sign up page. Once the user enters their details and requests to be registered on the system. The Request handler class then adds new user in the database through php file.The database is then
+updated with the new user, all the relevant details, and the user is authorized to access the
+system with a personal account, then user is redirected to Login screen.
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/SignUpActivityDiagram.jpg!
+
