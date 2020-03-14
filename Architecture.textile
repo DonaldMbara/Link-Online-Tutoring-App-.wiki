@@ -65,4 +65,4 @@ to the log in page. The system’s command queue is then populated with the user
 The the request handler class then processes the student number entered by the user, and requests to
 check the existence of that user in the database. 
 
-!Documents/UML_MODEL/Activity Diagrams/Login Activity Diagram.jpg!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/Activity Diagrams/Login Activity Diagram.jpg!
