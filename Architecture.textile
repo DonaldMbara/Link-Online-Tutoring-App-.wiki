@@ -79,3 +79,6 @@ system with a personal account, then user is redirected to Login screen.
 
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/SignUpActivityDiagram.jpg!
 
+
+**Deployment_diagram**
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/deployment.png!
