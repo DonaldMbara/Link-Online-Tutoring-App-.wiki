@@ -85,6 +85,7 @@ system with a personal account, then user is redirected to Login screen.
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagram.png!
 
 Physical View**
 
