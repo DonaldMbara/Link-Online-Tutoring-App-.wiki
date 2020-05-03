@@ -52,11 +52,12 @@ Database: lamp server.
 Diagrams: draw.io
 Schedule: taiga.io
 
-**Use_case **
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/userCases_.jpg!
+**1.Use_case **
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/use_case.png!
 
 
-**Login Activity Diagram**
+**2.1 Login Activity Diagram**
 
 The following activity diagram explains the relationships between the system, the interface and
 the database when a user of the system tries to login to the system.
@@ -67,7 +68,7 @@ check the existence of that user in the database.
 
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/LoginActivityDiagram.jpg!
 
-**Sign Up Activity Diagram**
+**2.2 Sign Up Activity Diagram**
 
 The following activity diagram explains the relationship between the user, the internal system and
 the database.
@@ -80,14 +81,14 @@ system with a personal account, then user is redirected to Login screen.
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/SignUpActivityDiagram.jpg!
 
 
-**5.  Development View**
+**3.  Development View**
 
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagram(1).png!
 
-**6.Physical View**
+**4.Physical View**
 
 A deployment diagram is shown below to visualize the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
 
