@@ -85,11 +85,12 @@ system with a personal account, then user is redirected to Login screen.
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagram1.png!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagram(1).png!
 
-Physical View**
+**6.Physical View**
 
 A deployment diagram is shown below to visualize the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
 
-**Deployment_diagram**
+Deployment_diagram:
+
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/deployment_diagram(1).png!
