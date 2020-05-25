@@ -81,14 +81,22 @@ system with a personal account, then user is redirected to Login screen.
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/SignUpActivityDiagram.jpg!
 
 
-**3.  Development View**
+**3. Logical view**
+Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
+
+Class diagram:
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/Copy%20of%20classDiagram.png!
+
+
+**4.  Development View**
 
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagram(1).png!
 
-**4.Physical View**
+**5.Physical View**
 
 A deployment diagram is shown below to visualize the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
 
