@@ -54,7 +54,7 @@ Schedule: taiga.io
 
 **1.Use_case **
 
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/use_case.png!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/use_case(1).png!
 
 
 **2.1 Login Activity Diagram**
@@ -86,7 +86,7 @@ Our logical view has a class diagram that show the individual classes of the pro
 
 Class diagram:
 
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/Copy%20of%20classDiagram.png!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/classDiagram.png!
 
 
 **4.  Development View**
