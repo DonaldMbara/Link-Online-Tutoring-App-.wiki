@@ -90,15 +90,13 @@ Class diagram:
 
 
 **4.  Development View**
-
-The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
+We represented our development view using a component diagram, our app has 3 major components and interfaces. The Android interface which is directly connected to the app as it hosts the app, The app interface that consists of all the app activities and other files, and the finally we have the database component that connects with the app via php.
 
 Component Diagram:
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/componentDiagramEdited.png!
 
 **5.Physical View**
-
-A deployment diagram is shown below to visualize the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
+We represented our physical view with a deployment diagram. this diagram describes the connection between the software and hardware nodes of the app. All the source code and other files related to this app will be deployment in an apk format. This app will make connections with mysql database through a web server software (HTTP Apache) all this will be facilitated by an android environment(ie android smartphone) that which will run the application.
 
 Deployment_diagram:
 
